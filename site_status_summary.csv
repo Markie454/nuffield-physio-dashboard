@@ -1,128 +1,128 @@
 site_slug,status,total_slots_found,next_available_date,days_until_available,physio_count_with_availability,actual_booking_url
-aberdeen,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/aberdeen
-aylesbury,has_availability,13,Thursday 10 December 2026,3.0,2,https://book.nuffieldhealth.com/physio/appointments/aylesbury
-london-battersea,has_availability,24,Thursday 10 December 2026,3.0,1,https://book.nuffieldhealth.com/physio/appointments/battersea-london
+aberdeen,has_availability,10,Friday 11 December 2026,3.0,1,https://book.nuffieldhealth.com/physio/appointments/aberdeen
+aylesbury,has_availability,11,Thursday 10 December 2026,2.0,2,https://book.nuffieldhealth.com/physio/appointments/aylesbury
+london-battersea,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/london-battersea
 london-bloomsbury,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/london-bloomsbury
-bolton,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/bolton
-bournemouth,has_availability,2,Tuesday 15 December 2026,8.0,2,https://book.nuffieldhealth.com/physio/appointments/bournemouth
-brentwood,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/brentwood
-brighton,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/brighton
-bristol-clifton,has_availability,5,Friday 11 December 2026,4.0,2,https://book.nuffieldhealth.com/physio/appointments/bristol-gym
+bolton,has_availability,9,Thursday 10 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/bolton
+bournemouth,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/bournemouth
+brentwood,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/brentwood
+brighton,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/brighton
+bristol-clifton,has_availability,4,Friday 11 December 2026,3.0,2,https://book.nuffieldhealth.com/physio/appointments/bristol-gym
 bristol,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/bristol
-bristol-north,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/bristol-north
-bromley,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/bromley
+bristol-north,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/bristol-north
+bromley,has_availability,1,Wednesday 09 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/bromley
 brondesbury-park,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/brondesbury-park
-cambridge-gym,has_availability,4,Friday 11 December 2026,4.0,1,https://book.nuffieldhealth.com/physio/appointments/cambridge-gym
-cannock,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/cannock
+cambridge-gym,has_availability,7,Friday 11 December 2026,3.0,2,https://book.nuffieldhealth.com/physio/appointments/cambridge-gym
+cannock,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/cannock
 cardiff-bay,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/cardiff-bay
 chelmsford,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chelmsford
-cheltenham,has_availability,16,Wednesday 09 December 2026,2.0,7,https://book.nuffieldhealth.com/physio/appointments/cheltenham
-chester,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chester
-chesterfield,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chesterfield
+cheltenham,has_availability,12,Wednesday 09 December 2026,1.0,7,https://book.nuffieldhealth.com/physio/appointments/cheltenham
+chester,has_availability,1,Thursday 17 December 2026,9.0,1,https://book.nuffieldhealth.com/physio/appointments/chester
+chesterfield,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chesterfield
 chichester,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chichester
-chigwell,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chigwell
+chigwell,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chigwell
 chingford,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chingford
-chislehurst,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chislehurst
-cottingley,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/cottingley
-covent-garden,has_availability,49,Tuesday 08 December 2026,1.0,3,https://book.nuffieldhealth.com/physio/appointments/covent-garden-london
-crawley,has_availability,40,Tuesday 08 December 2026,1.0,2,https://book.nuffieldhealth.com/physio/appointments/crawley
-croydon,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/croydon
-croydon-central,has_availability,9,Thursday 10 December 2026,3.0,1,https://book.nuffieldhealth.com/physio/appointments/croydon-central
-cwmbran,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/cwmbran
-derby-gym,has_availability,1,Wednesday 09 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/derby-gym
-derby,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/derby
-devonshire,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/devonshire
+chislehurst,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/chislehurst
+cottingley,has_availability,1,Wednesday 16 December 2026,8.0,1,https://book.nuffieldhealth.com/physio/appointments/cottingley
+covent-garden,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/covent-garden
+crawley,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/crawley
+croydon,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/croydon
+croydon-central,has_availability,7,Thursday 10 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/croydon-central
+cwmbran,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/cwmbran
+derby-gym,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/derby-gym
+derby,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/derby
+devonshire,has_availability,10,Wednesday 09 December 2026,1.0,3,https://book.nuffieldhealth.com/physio/appointments/plymouth-the-devonshire
 didsbury,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/didsbury
 ealing,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/ealing
-east-kilbride,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/east-kilbride
+east-kilbride,has_availability,33,Wednesday 09 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/east-kilbride
 edinburgh,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/edinburgh
-edinburgh-fountain-park,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/edinburgh-fountain-park
-edinburgh-omni,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/edinburgh-omni
-enfield,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/enfield
-exeter,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/exeter
+edinburgh-fountain-park,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/edinburgh-fountain-park
+edinburgh-omni,has_availability,5,Friday 18 December 2026,10.0,2,https://book.nuffieldhealth.com/physio/appointments/edinburgh-omni
+enfield,has_availability,14,Wednesday 09 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/enfield
+exeter,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/exeter
 farnborough,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/farnborough
-farnham,has_availability,7,Tuesday 08 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/farnham
-friern-barnet-london,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/friern-barnet-london
-glasgow-giffnock,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/glasgow-giffnock
+farnham,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/farnham
+friern-barnet-london,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/friern-barnet-london
+glasgow-giffnock,has_availability,13,Thursday 10 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/glasgow-giffnock
 glasgow,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/glasgow
-glasgow-hospital,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/glasgow-hospital
+glasgow-hospital,has_availability,14,Wednesday 09 December 2026,1.0,4,https://book.nuffieldhealth.com/physio/appointments/glasgow-hospital
 gloucester,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/gloucester
-gosforth,has_availability,1,Wednesday 09 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/gosforth
-guildford-gym,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/guildford-gym
+gosforth,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/gosforth
+guildford-gym,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/guildford-gym
 guildford,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/guildford
-guiseley,has_availability,6,Wednesday 09 December 2026,2.0,2,https://book.nuffieldhealth.com/physio/appointments/guiseley
+guiseley,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/guiseley
 hampshire,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/hampshire
-harrogate,has_availability,15,Wednesday 09 December 2026,2.0,2,https://book.nuffieldhealth.com/physio/appointments/harrogate
-haywards-heath,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/haywards-heath
+harrogate,has_availability,14,Wednesday 09 December 2026,1.0,2,https://book.nuffieldhealth.com/physio/appointments/harrogate
+haywards-heath,has_availability,5,Tuesday 15 December 2026,7.0,2,https://book.nuffieldhealth.com/physio/appointments/haywards-heath
 hemel-hempstead,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/hemel-hempstead
-london-hendon,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/hendon-london
-hereford,has_availability,4,Friday 11 December 2026,4.0,2,https://book.nuffieldhealth.com/physio/appointments/hereford
-ilford,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/ilford
+london-hendon,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/london-hendon
+hereford,has_availability,6,Friday 11 December 2026,3.0,2,https://book.nuffieldhealth.com/physio/appointments/hereford
+ilford,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/ilford
 ipswich,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/ipswich
-islington-london,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/islington-london
-kingston,has_availability,14,Thursday 10 December 2026,3.0,1,https://book.nuffieldhealth.com/physio/appointments/kingston
-leamington-spa,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/leamington-spa
-leatherhead,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/leatherhead
+islington-london,has_availability,9,Thursday 17 December 2026,9.0,1,https://book.nuffieldhealth.com/physio/appointments/islington-london
+kingston,has_availability,6,Thursday 10 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/kingston
+leamington-spa,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/leamington-spa
+leatherhead,has_availability,2,Thursday 10 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/leatherhead
 leeds-gym,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/leeds-gym
 leeds,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/leeds
-leicester-gym,has_availability,1,Tuesday 08 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/leicester-gym
+leicester-gym,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/leicester-gym
 leicester,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/leicester
 letchworth,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/letchworth
-liverpool,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/liverpool
+liverpool,has_availability,17,Wednesday 09 December 2026,1.0,2,https://book.nuffieldhealth.com/physio/appointments/liverpool
 london-canary-wharf,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/london-canary-wharf
-london-city,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/london-city
-london-west-end,has_availability,14,Wednesday 09 December 2026,2.0,3,https://book.nuffieldhealth.com/physio/appointments/west-end-london
-mihp,has_availability,4,Monday 14 December 2026,7.0,1,https://book.nuffieldhealth.com/physio/appointments/mihp
+london-city,has_availability,20,Thursday 10 December 2026,2.0,3,https://book.nuffieldhealth.com/physio/appointments/city-gym-london
+london-west-end,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/london-west-end
+mihp,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/mihp
 manchester-printworks,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/manchester-printworks
-milngavie,has_availability,11,Friday 11 December 2026,4.0,1,https://book.nuffieldhealth.com/physio/appointments/milngavie
-milton-keynes,has_availability,9,Tuesday 08 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/milton-keynes
+milngavie,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/milngavie
+milton-keynes,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/milton-keynes
 moorgate,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/moorgate
 newbury,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/newbury
-newcastle,has_availability,4,Tuesday 08 December 2026,1.0,3,https://book.nuffieldhealth.com/physio/appointments/newcastle
+newcastle,has_availability,1,Thursday 17 December 2026,9.0,1,https://book.nuffieldhealth.com/physio/appointments/newcastle
 newcastle-under-lyme,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/newcastle-under-lyme
-norbury,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/norbury
-northampton,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/northampton
-norwich,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/norwich
-nottingham,has_availability,20,Tuesday 08 December 2026,1.0,2,https://book.nuffieldhealth.com/physio/appointments/nottingham
-nuneaton,has_availability,1,Thursday 17 December 2026,10.0,1,https://book.nuffieldhealth.com/physio/appointments/nuneaton
-oxford,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/oxford
-oxfordshire,has_availability,3,Tuesday 15 December 2026,8.0,1,https://book.nuffieldhealth.com/physio/appointments/oxfordshire
+norbury,has_availability,1,Monday 21 December 2026,13.0,1,https://book.nuffieldhealth.com/physio/appointments/norbury
+northampton,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/northampton
+norwich,has_availability,9,Saturday 12 December 2026,4.0,1,https://book.nuffieldhealth.com/physio/appointments/norwich
+nottingham,has_availability,9,Wednesday 09 December 2026,1.0,2,https://book.nuffieldhealth.com/physio/appointments/nottingham
+nuneaton,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/nuneaton
+oxford,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/oxford
+oxfordshire,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/oxfordshire
 london-paddington,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/london-paddington
 plymouth,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/plymouth
-portsmouth,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/portsmouth
-preston,has_availability,2,Tuesday 08 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/preston
-reading,has_availability,4,Thursday 17 December 2026,10.0,1,https://book.nuffieldhealth.com/physio/appointments/reading
-romford,has_availability,36,Tuesday 08 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/romford
-rugby,has_availability,11,Wednesday 09 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/rugby
-sheffield,has_availability,5,Wednesday 16 December 2026,9.0,2,https://book.nuffieldhealth.com/physio/appointments/sheffield
-shipley,has_availability,6,Monday 14 December 2026,7.0,2,https://book.nuffieldhealth.com/physio/appointments/shipley
-shoreditch,has_availability,1,Tuesday 08 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/shoreditch-london
+portsmouth,has_availability,8,Wednesday 16 December 2026,8.0,1,https://book.nuffieldhealth.com/physio/appointments/portsmouth
+preston,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/preston
+reading,has_availability,3,Tuesday 15 December 2026,7.0,1,https://book.nuffieldhealth.com/physio/appointments/reading
+romford,has_availability,27,Thursday 10 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/romford
+rugby,has_availability,11,Wednesday 09 December 2026,1.0,1,https://book.nuffieldhealth.com/physio/appointments/rugby
+sheffield,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/sheffield
+shipley,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/shipley
+shoreditch,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/shoreditch-london
 shrewsbury,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/shrewsbury
 st-albans,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/st-albans
-stockley-park,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/stockley-park
+stockley-park,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/stockley-park
 stoke-poges,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/stoke-poges
-sunbury,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/sunbury
+sunbury,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/sunbury
 surbiton,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/surbiton
-swindon,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/swindon
-taunton-gym,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/taunton-gym
+swindon,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/swindon
+taunton-gym,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/taunton-gym
 taunton,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/taunton
-tees,has_availability,19,Tuesday 08 December 2026,1.0,4,https://book.nuffieldhealth.com/physio/appointments/tees
+tees,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/tees
 telford,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/telford
 the-vale,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/the-vale
 tunbridge-wells-gym,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/tunbridge-wells-gym
 tunbridge-wells,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/tunbridge-wells
-wakefield,has_availability,8,Tuesday 15 December 2026,8.0,2,https://book.nuffieldhealth.com/physio/appointments/wakefield
+wakefield,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/wakefield
 london-wandsworth,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/london-wandsworth
-wandsworth-southside,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/wandsworth-southside
-west-byfleet,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/west-byfleet
-weston-super-mare,has_availability,3,Wednesday 09 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/weston-super-mare
+wandsworth-southside,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/wandsworth-southside
+west-byfleet,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/west-byfleet
+weston-super-mare,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/weston-super-mare
 woking,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/woking
 wolverhampton-gym,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/wolverhampton-gym
-wolverhampton,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/wolverhampton-hospital
-york,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/york
-barbican-medical-centre,has_availability,30,Tuesday 08 December 2026,1.0,3,https://book.nuffieldhealth.com/physio/appointments/barbican-medical-centre
-warwick,has_availability,26,Wednesday 09 December 2026,2.0,1,https://book.nuffieldhealth.com/physio/appointments/warwick
+wolverhampton,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/wolverhampton
+york,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/york
+barbican-medical-centre,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/barbican-medical-centre
+warwick,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/warwick
 hertford,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/hertford
-medway,has_availability,25,Monday 14 December 2026,7.0,1,https://book.nuffieldhealth.com/physio/appointments/medway
-wimbledon,zero_availability,0,,,0,https://book.nuffieldhealth.com/physio/appointments/wimbledon
+medway,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/medway
+wimbledon,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/wimbledon
 birmingham-rubery,error,0,,,0,https://book.nuffieldhealth.com/physio/appointments/birmingham-rubery
