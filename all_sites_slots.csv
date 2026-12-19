@@ -1,14 +1,11 @@
 site_slug,date,day_active,start_time,end_time,professional_name,professional_id,gender,site_id,session_id
 aberdeen,Monday 21 December 2026,True,14:15,15:00,Mrs Jennifer Dunbar,001w000001L7d6sAAB,Female,a0O2000000AeJ9zEAF,a0WTw0000048rhZMAQ
-aylesbury,Monday 21 December 2026,True,14:00,14:45,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003qvoVMAQ
+aylesbury,Wednesday 23 December 2026,True,11:45,12:30,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003qvoYMAQ
 aylesbury,Wednesday 23 December 2026,True,14:00,14:45,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003qvodMAA
 aylesbury,Tuesday 29 December 2026,True,08:00,08:45,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003qvoZMAQ
 aylesbury,Tuesday 29 December 2026,True,11:45,12:30,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003qvoZMAQ
 aylesbury,Wednesday 30 December 2026,True,08:00,08:45,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003qvoaMAA
-aylesbury,Wednesday 30 December 2026,True,10:45,11:30,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003qvoaMAA
 aylesbury,Wednesday 30 December 2026,True,14:30,15:15,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003qvoeMAA
-london-battersea,Saturday 19 December 2026,True,09:15,10:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdpDHMAZ
-london-battersea,Tuesday 22 December 2026,True,10:45,11:30,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTpMAJ
 london-battersea,Tuesday 22 December 2026,True,16:15,17:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUTMAZ
 london-battersea,Wednesday 23 December 2026,True,12:00,12:45,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUuMAJ
 london-battersea,Wednesday 23 December 2026,True,12:45,13:30,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUuMAJ
@@ -18,12 +15,10 @@ london-battersea,Wednesday 23 December 2026,True,16:30,17:15,Mr Ali Momeni Pour,
 london-battersea,Wednesday 23 December 2026,True,17:15,18:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdpCKMAZ
 london-battersea,Wednesday 23 December 2026,True,18:00,18:45,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdpCKMAZ
 london-battersea,Wednesday 23 December 2026,True,18:45,19:30,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdpCKMAZ
-london-battersea,Thursday 24 December 2026,True,09:00,09:45,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
-london-battersea,Thursday 24 December 2026,True,09:45,10:30,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
-london-battersea,Thursday 24 December 2026,True,10:30,11:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
-london-battersea,Thursday 24 December 2026,True,11:15,12:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
-london-battersea,Thursday 24 December 2026,True,12:00,12:45,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
-london-battersea,Thursday 24 December 2026,True,12:45,13:30,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
+london-battersea,Thursday 24 December 2026,True,09:30,10:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
+london-battersea,Thursday 24 December 2026,True,10:15,11:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
+london-battersea,Thursday 24 December 2026,True,11:30,12:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
+london-battersea,Thursday 24 December 2026,True,12:15,13:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTqMAJ
 london-battersea,Thursday 24 December 2026,True,14:30,15:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUUMAZ
 london-battersea,Thursday 24 December 2026,True,15:15,16:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUUMAZ
 london-battersea,Thursday 24 December 2026,True,16:00,16:45,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUUMAZ
@@ -32,8 +27,7 @@ london-battersea,Saturday 26 December 2026,True,08:30,09:15,Mr Ali Momeni Pour,0
 london-battersea,Saturday 26 December 2026,True,09:15,10:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdpDIMAZ
 london-battersea,Saturday 26 December 2026,True,11:30,12:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdpDcMAJ
 london-battersea,Saturday 26 December 2026,True,12:15,13:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdpDcMAJ
-london-battersea,Tuesday 29 December 2026,True,09:00,09:45,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTrMAJ
-london-battersea,Tuesday 29 December 2026,True,09:45,10:30,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTrMAJ
+london-battersea,Tuesday 29 December 2026,True,09:30,10:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTrMAJ
 london-battersea,Tuesday 29 December 2026,True,11:30,12:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTrMAJ
 london-battersea,Tuesday 29 December 2026,True,12:15,13:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTrMAJ
 london-battersea,Tuesday 29 December 2026,True,14:30,15:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUVMAZ
@@ -41,7 +35,6 @@ london-battersea,Tuesday 29 December 2026,True,15:15,16:00,Mr Ali Momeni Pour,00
 london-battersea,Tuesday 29 December 2026,True,16:00,16:45,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUVMAZ
 london-battersea,Tuesday 29 December 2026,True,16:45,17:30,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUVMAZ
 london-battersea,Wednesday 30 December 2026,True,12:00,12:45,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUvMAJ
-london-battersea,Wednesday 30 December 2026,True,12:45,13:30,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUvMAJ
 london-battersea,Wednesday 30 December 2026,True,13:30,14:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUvMAJ
 london-battersea,Wednesday 30 December 2026,True,14:15,15:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUvMAJ
 london-battersea,Wednesday 30 December 2026,True,16:30,17:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdpCLMAZ
@@ -56,9 +49,7 @@ london-battersea,Thursday 31 December 2026,True,12:00,12:45,Mr Ali Momeni Pour,0
 london-battersea,Thursday 31 December 2026,True,12:45,13:30,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcTsMAJ
 london-battersea,Thursday 31 December 2026,True,15:30,16:15,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUWMAZ
 london-battersea,Thursday 31 December 2026,True,16:15,17:00,Mr Ali Momeni Pour,001Pz00000wUTEhIAO,Male,a0O2000000AeJB6EAN,a0WPz00000VdcUWMAZ
-bristol-clifton,Tuesday 22 December 2026,True,09:45,10:30,Mr Will Astill,001Pz00000yLC6xIAG,Male,a0O2000000AeJBqEAN,a0WTw000003pbNCMAY
 bristol-clifton,Wednesday 23 December 2026,True,11:15,12:00,Mr Simon Dunkley,0014J00000j1I8IQAU,Male,a0O2000000AeJBqEAN,a0WTw000003gEPsMAM
-bristol-clifton,Wednesday 23 December 2026,True,14:30,15:15,Mr Simon Dunkley,0014J00000j1I8IQAU,Male,a0O2000000AeJBqEAN,a0WTw000003gEPyMAM
 bristol-clifton,Thursday 31 December 2026,True,14:15,15:00,Miss Fiona Everton,00120000010rxT0AAI,Female,a0O2000000AeJBqEAN,a0WTw000003iBR6MAM
 bristol-clifton,Thursday 31 December 2026,True,15:00,15:45,Miss Fiona Everton,00120000010rxT0AAI,Female,a0O2000000AeJBqEAN,a0WTw000003iBRCMA2
 bristol-clifton,Thursday 31 December 2026,True,16:15,17:00,Miss Fiona Everton,00120000010rxT0AAI,Female,a0O2000000AeJBqEAN,a0WTw000003iBRCMA2
@@ -66,43 +57,36 @@ bristol-clifton,Thursday 31 December 2026,True,17:00,17:45,Miss Fiona Everton,00
 bristol-clifton,Thursday 31 December 2026,True,17:45,18:30,Miss Fiona Everton,00120000010rxT0AAI,Female,a0O2000000AeJBqEAN,a0WTw000003iBRCMA2
 bristol-north,Thursday 31 December 2026,True,08:30,09:15,Mr Aaron Armoogum (ADULTS ONLY),001Pz00000E9tdFIAR,Male,a0Ow000000KKrHiEAL,a0WTw000003uStIMAU
 bristol-north,Thursday 31 December 2026,True,09:15,10:00,Mr Aaron Armoogum (ADULTS ONLY),001Pz00000E9tdFIAR,Male,a0Ow000000KKrHiEAL,a0WTw000003uStIMAU
-bristol-north,Thursday 31 December 2026,True,13:00,13:45,Mr Aaron Armoogum (ADULTS ONLY),001Pz00000E9tdFIAR,Male,a0Ow000000KKrHiEAL,a0WTw000003uStKMAU
 bristol-north,Thursday 31 December 2026,True,13:45,14:30,Mr Aaron Armoogum (ADULTS ONLY),001Pz00000E9tdFIAR,Male,a0Ow000000KKrHiEAL,a0WTw000003uStKMAU
+brondesbury-park,Monday 21 December 2026,True,12:00,12:45,Mr Panagiotis Michaleas,0014J00000I8VPYQA3,Male,a0O2000000AeJBvEAN,a0WPz00000VHHiiMAH
 brondesbury-park,Monday 21 December 2026,True,14:30,15:15,Mr Panagiotis Michaleas,0014J00000I8VPYQA3,Male,a0O2000000AeJBvEAN,a0WPz00000VHJEIMA5
 cambridge-gym,Wednesday 23 December 2026,True,07:30,08:15,Mr Sanchit Jain,0014J00000kqygTQAQ,Male,a0Ow000000CHLUEEA5,a0WTw000004CqIHMA0
-cardiff-bay,Friday 18 December 2026,True,16:00,16:45,Ms Keshika Tharimena,001Pz00000OO3rnIAD,Female,a0O2000000AeJMKEA3,a0WPz00000XG4MUMA1
-cardiff-bay,Tuesday 22 December 2026,True,09:15,10:00,Ms Keshika Tharimena,001Pz00000OO3rnIAD,Female,a0O2000000AeJMKEA3,a0WTw000003s3SHMAY
 cardiff-bay,Tuesday 29 December 2026,True,10:15,11:00,Ms Keshika Tharimena,001Pz00000OO3rnIAD,Female,a0O2000000AeJMKEA3,a0WTw000003s3SGMAY
-cheltenham,Thursday 24 December 2026,True,08:00,08:45,Miss Erin Caughey,001Pz00000orL6NIAU,Female,a0O2000000AeJHTEA3,a0WPz00000M1ojUMAR
-cheltenham,Thursday 24 December 2026,True,08:45,09:30,Miss Erin Caughey,001Pz00000orL6NIAU,Female,a0O2000000AeJHTEA3,a0WPz00000M1ojUMAR
+cheltenham,Monday 21 December 2026,True,13:30,14:15,Mr Huw Dimond,0014J00000Fz9YpQAJ,Male,a0O2000000AeJHTEA3,a0WTw000003qVCgMAM
+cheltenham,Wednesday 23 December 2026,True,10:30,11:15,Miss Laura Hale,001w000001CG3ZHAA1,Female,a0O2000000AeJHTEA3,a0WPz00000JQgorMAD
 cheltenham,Thursday 24 December 2026,True,08:00,08:45,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WPz00000WPJNaMAP
 cheltenham,Thursday 24 December 2026,True,08:45,09:30,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WPz00000WPJNaMAP
 cheltenham,Thursday 24 December 2026,True,09:30,10:15,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WPz00000WPJNaMAP
 cheltenham,Thursday 24 December 2026,True,10:15,11:00,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WPz00000WPJNaMAP
-cheltenham,Thursday 24 December 2026,True,11:00,11:45,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WPz00000WPJNaMAP
+cheltenham,Wednesday 30 December 2026,True,14:15,15:00,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WTw000004Q8PRMA0
 cottingley,Wednesday 23 December 2026,True,16:30,17:15,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WPz00000XMYLlMAP
 cottingley,Wednesday 23 December 2026,True,18:30,19:15,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WPz00000XMYLlMAP
 cottingley,Wednesday 30 December 2026,True,08:00,08:45,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjlMAC
 cottingley,Wednesday 30 December 2026,True,09:30,10:15,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjlMAC
-cottingley,Wednesday 30 December 2026,True,10:15,11:00,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjlMAC
 cottingley,Wednesday 30 December 2026,True,16:30,17:15,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjxMAC
 cottingley,Wednesday 30 December 2026,True,17:15,18:00,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjxMAC
 cottingley,Wednesday 30 December 2026,True,18:00,18:45,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjxMAC
 cottingley,Wednesday 30 December 2026,True,18:45,19:30,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjxMAC
-covent-garden,Friday 18 December 2026,True,14:45,15:30,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdKsnMAF
-covent-garden,Friday 18 December 2026,True,14:30,15:15,Mr Lewis Johnson,001w000001cdPl9AAE,Male,a0O2000000AeJChEAN,a0WTw000003ZpRMMA0
-covent-garden,Monday 21 December 2026,True,12:30,13:15,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000Vdrh4MAB
-covent-garden,Monday 21 December 2026,True,13:15,14:00,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000Vdrh4MAB
+covent-garden,Monday 21 December 2026,True,13:00,13:45,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000Vdrh4MAB
+covent-garden,Monday 21 December 2026,True,16:00,16:45,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdrhKMAR
 covent-garden,Monday 21 December 2026,True,17:30,18:15,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdrhKMAR
 covent-garden,Tuesday 22 December 2026,True,10:30,11:15,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdKs2MAF
 covent-garden,Tuesday 22 December 2026,True,09:30,10:15,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004AgjsMAC
-covent-garden,Tuesday 22 December 2026,True,12:00,12:45,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004AgjsMAC
 covent-garden,Tuesday 22 December 2026,True,14:15,15:00,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdKsoMAF
 covent-garden,Tuesday 22 December 2026,True,15:30,16:15,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdKsoMAF
 covent-garden,Tuesday 22 December 2026,True,15:00,15:45,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004Agk7MAC
 covent-garden,Tuesday 22 December 2026,True,15:45,16:30,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004Agk7MAC
 covent-garden,Thursday 24 December 2026,True,10:30,11:15,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004AgkMMAS
-covent-garden,Thursday 24 December 2026,True,11:45,12:30,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004AgkMMAS
 covent-garden,Tuesday 29 December 2026,True,09:00,09:45,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004AgjtMAC
 covent-garden,Tuesday 29 December 2026,True,10:30,11:15,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004AgjtMAC
 covent-garden,Tuesday 29 December 2026,True,14:00,14:45,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004Agk8MAC
@@ -121,22 +105,15 @@ crawley,Monday 28 December 2026,True,09:30,10:15,Mrs Rasheela Fareed,001Pz000007
 crawley,Monday 28 December 2026,True,10:15,11:00,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9JHMAY
 crawley,Monday 28 December 2026,True,11:00,11:45,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9JHMAY
 crawley,Monday 28 December 2026,True,11:45,12:30,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9JHMAY
-croydon-central,Tuesday 22 December 2026,True,14:30,15:15,Ms Lucy Redmond,0012X00001ordv2QAA,Female,a0Ow000000KKrHlEAL,a0WTw000003gE3XMAU
-croydon-central,Thursday 31 December 2026,True,08:00,08:45,Ms Lucy Redmond,0012X00001ordv2QAA,Female,a0Ow000000KKrHlEAL,a0WTw000003gE3OMAU
 derby-gym,Wednesday 30 December 2026,True,08:30,09:15,Mr Steven Tjon Soei Len,00120000010rxMHAAY,Male,a0Ow000000KKrHZEA1,a0WPz00000JXf8jMAD
-derby-gym,Wednesday 30 December 2026,True,13:15,14:00,Mr Steven Tjon Soei Len,00120000010rxMHAAY,Male,a0Ow000000KKrHZEA1,a0WPz00000JXf9aMAD
-derby-gym,Wednesday 30 December 2026,True,14:00,14:45,Mr Steven Tjon Soei Len,00120000010rxMHAAY,Male,a0Ow000000KKrHZEA1,a0WPz00000JXf9aMAD
-derby-gym,Wednesday 30 December 2026,True,14:45,15:30,Mr Steven Tjon Soei Len,00120000010rxMHAAY,Male,a0Ow000000KKrHZEA1,a0WPz00000JXf9aMAD
+derby-gym,Wednesday 30 December 2026,True,13:45,14:30,Mr Steven Tjon Soei Len,00120000010rxMHAAY,Male,a0Ow000000KKrHZEA1,a0WPz00000JXf9aMAD
+derby-gym,Wednesday 30 December 2026,True,14:30,15:15,Mr Steven Tjon Soei Len,00120000010rxMHAAY,Male,a0Ow000000KKrHZEA1,a0WPz00000JXf9aMAD
 derby-gym,Thursday 31 December 2026,True,08:00,08:45,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WPz00000JnKjBMAV
 derby-gym,Thursday 31 December 2026,True,08:45,09:30,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WPz00000JnKjBMAV
 derby-gym,Thursday 31 December 2026,True,09:30,10:15,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WPz00000JnKjBMAV
 derby-gym,Thursday 31 December 2026,True,10:15,11:00,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WPz00000JnKjBMAV
 derby-gym,Thursday 31 December 2026,True,11:00,11:45,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WPz00000JnKjBMAV
 didsbury,Tuesday 22 December 2026,True,08:30,09:15,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zWMAQ
-didsbury,Tuesday 22 December 2026,True,10:00,10:45,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zWMAQ
-didsbury,Tuesday 22 December 2026,True,10:45,11:30,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zWMAQ
-didsbury,Tuesday 22 December 2026,True,13:45,14:30,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zcMAA
-didsbury,Tuesday 22 December 2026,True,14:30,15:15,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zcMAA
 didsbury,Tuesday 29 December 2026,True,08:10,08:55,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zXMAQ
 didsbury,Tuesday 29 December 2026,True,08:55,09:40,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zXMAQ
 didsbury,Tuesday 29 December 2026,True,09:40,10:25,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zXMAQ
@@ -144,6 +121,7 @@ didsbury,Tuesday 29 December 2026,True,12:30,13:15,Mr Michael Eachus,001Pz00000z
 didsbury,Tuesday 29 December 2026,True,13:15,14:00,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zdMAA
 didsbury,Tuesday 29 December 2026,True,14:00,14:45,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zdMAA
 didsbury,Tuesday 29 December 2026,True,14:45,15:30,Mr Michael Eachus,001Pz00000zGcBIIA0,Male,a0Ow000000KKrHfEAL,a0WTw000003n7zdMAA
+ealing,Tuesday 22 December 2026,True,16:15,17:00,Mr Panagiotis Michaleas,0014J00000I8VPYQA3,Male,a0Ow000000KKqUyEAL,a0WPz00000VHHjEMAX
 ealing,Wednesday 23 December 2026,True,14:15,15:00,Mr Panagiotis Michaleas,0014J00000I8VPYQA3,Male,a0Ow000000KKqUyEAL,a0WPz00000VHHkDMAX
 ealing,Wednesday 23 December 2026,True,15:00,15:45,Mr Panagiotis Michaleas,0014J00000I8VPYQA3,Male,a0Ow000000KKqUyEAL,a0WPz00000VHHkDMAX
 ealing,Thursday 24 December 2026,True,08:30,09:15,Mr Panagiotis Michaleas,0014J00000I8VPYQA3,Male,a0Ow000000KKqUyEAL,a0WPz00000VHHjkMAH
@@ -165,10 +143,6 @@ east-kilbride,Wednesday 23 December 2026,True,10:30,11:15,Mr Daniel Tiboldi,001T
 east-kilbride,Wednesday 23 December 2026,True,11:15,12:00,Mr Daniel Tiboldi,001Tw00000zycSIIAY,Male,a0O2000000AeJDGEA3,a0WTw000004HgdgMAC
 east-kilbride,Wednesday 23 December 2026,True,14:45,15:30,Mr Daniel Tiboldi,001Tw00000zycSIIAY,Male,a0O2000000AeJDGEA3,a0WTw000004HgdsMAC
 east-kilbride,Wednesday 23 December 2026,True,15:30,16:15,Mr Daniel Tiboldi,001Tw00000zycSIIAY,Male,a0O2000000AeJDGEA3,a0WTw000004HgdsMAC
-edinburgh,Wednesday 23 December 2026,True,15:30,16:15,Mr Alex (treats 10+) Howarth,0014J00000Ap6KsQAJ,Male,a0O2000000AfgGkEAJ,a0WPz00000XSTMQMA5
-glasgow-hospital,Monday 21 December 2026,True,15:45,16:30,Miss Claire McGonigle,001Pz000014lkeBIAQ,Female,a0O2000000AeJHXEA3,a0WTw0000048F9HMAU
-glasgow-hospital,Wednesday 23 December 2026,True,07:30,08:15,Mrs Claire Beckett,00120000012fi2jAAA,Female,a0O2000000AeJHXEA3,a0WTw000004EhswMAC
-glasgow-hospital,Wednesday 23 December 2026,True,08:15,09:00,Mrs Claire Beckett,00120000012fi2jAAA,Female,a0O2000000AeJHXEA3,a0WTw000004EhswMAC
 glasgow-hospital,Tuesday 29 December 2026,True,08:30,09:15,Mrs Claire Beckett,00120000012fi2jAAA,Female,a0O2000000AeJHXEA3,a0WTw000004NYbNMAW
 glasgow-hospital,Tuesday 29 December 2026,True,09:15,10:00,Mrs Claire Beckett,00120000012fi2jAAA,Female,a0O2000000AeJHXEA3,a0WTw000004NYbNMAW
 glasgow-hospital,Tuesday 29 December 2026,True,10:00,10:45,Mrs Claire Beckett,00120000012fi2jAAA,Female,a0O2000000AeJHXEA3,a0WTw000004NYbNMAW
@@ -185,7 +159,7 @@ haywards-heath,Tuesday 22 December 2026,True,08:00,08:45,Miss Georgina Little (1
 haywards-heath,Tuesday 22 December 2026,True,08:45,09:30,Miss Georgina Little (18yrs+),001Pz00000uhECMIA2,Female,a0O2000000AeJHZEA3,a0WPz00000VVnDxMAL
 haywards-heath,Tuesday 22 December 2026,True,10:00,10:45,Miss Georgina Little (18yrs+),001Pz00000uhECMIA2,Female,a0O2000000AeJHZEA3,a0WPz00000VVnDxMAL
 haywards-heath,Tuesday 22 December 2026,True,13:45,14:30,Miss Georgina Little (18yrs+),001Pz00000uhECMIA2,Female,a0O2000000AeJHZEA3,a0WTw000003uPa0MAE
-haywards-heath,Tuesday 22 December 2026,True,15:30,16:15,Miss Georgina Little (18yrs+),001Pz00000uhECMIA2,Female,a0O2000000AeJHZEA3,a0WTw000003uPa0MAE
+haywards-heath,Tuesday 22 December 2026,True,14:45,15:30,Mr Mahli Macwana (18+ only),001Tw00000xZTupIAG,Male,a0O2000000AeJHZEA3,a0WTw0000045u4GMAQ
 haywards-heath,Wednesday 23 December 2026,True,08:00,08:45,Miss Georgina Little (18yrs+),001Pz00000uhECMIA2,Female,a0O2000000AeJHZEA3,a0WPz00000VVnDyMAL
 haywards-heath,Wednesday 23 December 2026,True,10:15,11:00,Mr Joshua Petty (18yrs+),0014J00000LCxqVQAT,Male,a0O2000000AeJHZEA3,a0WPz00000VVm6KMAT
 haywards-heath,Wednesday 23 December 2026,True,13:00,13:45,Miss Georgina Little (18yrs+),001Pz00000uhECMIA2,Female,a0O2000000AeJHZEA3,a0WTw000003uPa1MAE
@@ -216,9 +190,7 @@ islington-london,Thursday 31 December 2026,True,13:45,14:30,Sebastien Marsh-Feil
 islington-london,Thursday 31 December 2026,True,15:30,16:15,Sebastien Marsh-Feiley,001Tw00000y038DIAQ,,a0Ow000000KKqUpEAL,a0WTw0000041chRMAQ
 islington-london,Thursday 31 December 2026,True,16:15,17:00,Sebastien Marsh-Feiley,001Tw00000y038DIAQ,,a0Ow000000KKqUpEAL,a0WTw0000041chRMAQ
 islington-london,Thursday 31 December 2026,True,17:00,17:45,Sebastien Marsh-Feiley,001Tw00000y038DIAQ,,a0Ow000000KKqUpEAL,a0WTw0000041chRMAQ
-leeds,Thursday 31 December 2026,True,15:30,16:15,Ms Emily Jackson,0012X00001nRFxBQAW,Female,a0O2000000AeJHdEAN,a0WTw000003exQ0MAI
 liverpool,Tuesday 22 December 2026,True,15:15,16:00,Mr Jamie Gardner,001w00000161aWFAAY,Male,a0Ow000000CI9ULEA1,a0WTw000003n926MAA
-london-city,Tuesday 22 December 2026,True,07:30,08:15,Mr Simon Webster,00120000010rxjYAAQ,Male,a0O2000000AeJCgEAN,a0WPz00000Ve5QbMAJ
 london-city,Tuesday 22 December 2026,True,09:45,10:30,Mr Simon Webster,00120000010rxjYAAQ,Male,a0O2000000AeJCgEAN,a0WPz00000Ve5QbMAJ
 london-city,Tuesday 22 December 2026,True,09:00,09:45,Mr Tim Holman,0014J00000kqp0NQAQ,Male,a0O2000000AeJCgEAN,a0WTw000003sjb9MAA
 london-city,Tuesday 22 December 2026,True,14:15,15:00,Mr Tim Holman,0014J00000kqp0NQAQ,Male,a0O2000000AeJCgEAN,a0WTw000003sjbTMAQ
@@ -261,7 +233,6 @@ london-west-end,Wednesday 30 December 2026,True,10:30,11:15,Niklas Antcliff,0014
 london-west-end,Wednesday 30 December 2026,True,11:15,12:00,Niklas Antcliff,0014J00000lANKvQAO,Male,a0O2000000AeJMcEAN,a0WTw000004N4GlMAK
 london-west-end,Wednesday 30 December 2026,True,14:30,15:15,Niklas Antcliff,0014J00000lANKvQAO,Male,a0O2000000AeJMcEAN,a0WTw000004N4GvMAK
 london-west-end,Wednesday 30 December 2026,True,15:15,16:00,Niklas Antcliff,0014J00000lANKvQAO,Male,a0O2000000AeJMcEAN,a0WTw000004N4GvMAK
-manchester-printworks,Monday 21 December 2026,True,13:30,14:15,Ms Alison Bugg,001w000001bd0BLAAY,Female,a0Ow000000EqNiuEAF,a0WPz00000WT8EAMA1
 manchester-printworks,Monday 21 December 2026,True,14:15,15:00,Ms Alison Bugg,001w000001bd0BLAAY,Female,a0Ow000000EqNiuEAF,a0WPz00000WT8EAMA1
 manchester-printworks,Monday 21 December 2026,True,15:15,16:00,Ms Alison Bugg,001w000001bd0BLAAY,Female,a0Ow000000EqNiuEAF,a0WPz00000WT8EAMA1
 milngavie,Tuesday 29 December 2026,True,12:30,13:15,Mr Connor Scott,001Pz000007s0aFIAQ,Male,a0Ow000000KKqUuEAL,a0WTw000004BhVeMAK
@@ -270,6 +241,7 @@ milngavie,Tuesday 29 December 2026,True,16:00,16:45,Mr Connor Scott,001Pz000007s
 milngavie,Tuesday 29 December 2026,True,16:45,17:30,Mr Connor Scott,001Pz000007s0aFIAQ,Male,a0Ow000000KKqUuEAL,a0WPz00000Ve673MAB
 milngavie,Tuesday 29 December 2026,True,17:30,18:15,Mr Connor Scott,001Pz000007s0aFIAQ,Male,a0Ow000000KKqUuEAL,a0WPz00000Ve673MAB
 milngavie,Tuesday 29 December 2026,True,18:15,19:00,Mr Connor Scott,001Pz000007s0aFIAQ,Male,a0Ow000000KKqUuEAL,a0WPz00000Ve673MAB
+moorgate,Monday 21 December 2026,True,11:15,12:00,Mr Robert Emes,001200000117rPZAAY,Male,a0Ow000000GSYngEAH,a0WTw000003V9VEMA0
 moorgate,Tuesday 22 December 2026,True,10:30,11:15,Mr Robert Emes,001200000117rPZAAY,Male,a0Ow000000GSYngEAH,a0WTw000003V9VrMAK
 moorgate,Tuesday 22 December 2026,True,09:30,10:15,Mr Alex Bush,001w000001MY9dUAAT,Male,a0Ow000000GSYngEAH,a0WTw0000040B9UMAU
 moorgate,Tuesday 22 December 2026,True,10:15,11:00,Mr Alex Bush,001w000001MY9dUAAT,Male,a0Ow000000GSYngEAH,a0WTw0000040B9UMAU
@@ -278,17 +250,14 @@ moorgate,Wednesday 23 December 2026,True,09:15,10:00,Mr Robert Emes,001200000117
 moorgate,Wednesday 23 December 2026,True,11:00,11:45,Mr Robert Emes,001200000117rPZAAY,Male,a0Ow000000GSYngEAH,a0WTw000003V9WHMA0
 moorgate,Wednesday 23 December 2026,True,13:00,13:45,Mr Robert Emes,001200000117rPZAAY,Male,a0Ow000000GSYngEAH,a0WTw000003V9WUMA0
 moorgate,Wednesday 23 December 2026,True,13:45,14:30,Mr Robert Emes,001200000117rPZAAY,Male,a0Ow000000GSYngEAH,a0WTw000003V9WUMA0
-moorgate,Wednesday 23 December 2026,True,14:30,15:15,Mr Robert Emes,001200000117rPZAAY,Male,a0Ow000000GSYngEAH,a0WTw000003V9WUMA0
 moorgate,Wednesday 23 December 2026,True,15:15,16:00,Mr Robert Emes,001200000117rPZAAY,Male,a0Ow000000GSYngEAH,a0WTw000003V9WUMA0
 moorgate,Thursday 24 December 2026,True,08:30,09:15,Mr Robert Emes,001200000117rPZAAY,Male,a0Ow000000GSYngEAH,a0WTw000003V9WhMAK
 moorgate,Thursday 24 December 2026,True,08:30,09:15,Mr Alex Bush,001w000001MY9dUAAT,Male,a0Ow000000GSYngEAH,a0WTw0000040B9VMAU
 moorgate,Thursday 24 December 2026,True,09:15,10:00,Mr Alex Bush,001w000001MY9dUAAT,Male,a0Ow000000GSYngEAH,a0WTw0000040B9VMAU
 moorgate,Thursday 24 December 2026,True,10:00,10:45,Mr Alex Bush,001w000001MY9dUAAT,Male,a0Ow000000GSYngEAH,a0WTw0000040B9VMAU
-newbury,Tuesday 22 December 2026,True,13:00,13:45,Mrs Shelley Hampson,001w000001glpMrAAI,Female,a0O2000000AeJH2EAN,a0WPz00000UQ9UmMAL
 norbury,Monday 21 December 2026,True,10:30,11:15,Ms Charlene Weeks (18+),0012X00001qVNUrQAO,Female,a0Ow000000CI0jiEAD,a0WPz00000MRqE5MAL
 norwich,Tuesday 29 December 2026,True,18:30,19:15,Alaine Capalad,001Pz000017Oy6bIAC,Female,a0Ow000000CI0jmEAD,a0WTw0000043zUZMAY
 norwich,Tuesday 29 December 2026,True,19:15,20:00,Alaine Capalad,001Pz000017Oy6bIAC,Female,a0Ow000000CI0jmEAD,a0WTw0000043zUZMAY
-london-paddington,Wednesday 23 December 2026,True,08:30,09:15,Mr Mirco Paldo,0014J00000qVtKkQAK,Male,a0O2000000AeJIPEA3,a0WTw000004GiZLMA0
 london-paddington,Wednesday 23 December 2026,True,09:15,10:00,Mr Mirco Paldo,0014J00000qVtKkQAK,Male,a0O2000000AeJIPEA3,a0WTw000004GiZLMA0
 london-paddington,Wednesday 23 December 2026,True,10:20,11:05,Mr Mirco Paldo,0014J00000qVtKkQAK,Male,a0O2000000AeJIPEA3,a0WTw000004GiZLMA0
 london-paddington,Wednesday 23 December 2026,True,14:00,14:45,Mr Mirco Paldo,0014J00000qVtKkQAK,Male,a0O2000000AeJIPEA3,a0WTw000004GiZ5MAK
@@ -300,7 +269,6 @@ london-paddington,Thursday 24 December 2026,True,10:45,11:30,Mr Mirco Paldo,0014
 romford,Monday 21 December 2026,True,08:30,09:15,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000JOt8xMAD
 romford,Monday 21 December 2026,True,13:45,14:30,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000JOt9TMAT
 romford,Monday 21 December 2026,True,14:30,15:15,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000JOt9TMAT
-romford,Tuesday 22 December 2026,True,13:00,13:45,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000JOs6yMAD
 romford,Tuesday 22 December 2026,True,13:45,14:30,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000JOs6yMAD
 romford,Tuesday 22 December 2026,True,14:30,15:15,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000JOs6yMAD
 romford,Tuesday 22 December 2026,True,15:15,16:00,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000JOs6yMAD
@@ -312,15 +280,12 @@ sheffield,Wednesday 23 December 2026,True,08:00,08:45,Mr Michael Murphy,0014J000
 sheffield,Wednesday 23 December 2026,True,15:00,15:45,Mr David Doherty,001w0000015C8m5AAC,Male,a0Ow000000CI9UMEA1,a0WTw000003ftVGMAY
 sheffield,Wednesday 23 December 2026,True,15:45,16:30,Mr David Doherty,001w0000015C8m5AAC,Male,a0Ow000000CI9UMEA1,a0WTw000003ftVGMAY
 sheffield,Wednesday 23 December 2026,True,16:30,17:15,Mr David Doherty,001w0000015C8m5AAC,Male,a0Ow000000CI9UMEA1,a0WTw000003ftVGMAY
-shrewsbury,Tuesday 22 December 2026,True,13:15,14:00,Mrs Jenny Brown,00120000010rxWsAAI,Female,a0O2000000AeJHjEAN,a0WPz00000IMK76MAH
 stoke-poges,Thursday 31 December 2026,True,10:30,11:15,Mrs Michelle Hopkins,001w00000162XnUAAU,Female,a0O2000000AeJLAEA3,a0WPz00000JOP9yMAH
 stoke-poges,Thursday 31 December 2026,True,12:00,12:45,Mrs Michelle Hopkins,001w00000162XnUAAU,Female,a0O2000000AeJLAEA3,a0WPz00000JOP9yMAH
-wakefield,Wednesday 30 December 2026,True,17:30,18:15,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDeMAO
-wakefield,Wednesday 30 December 2026,True,18:15,19:00,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDeMAO
+wakefield,Wednesday 30 December 2026,True,18:00,18:45,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDeMAO
+wakefield,Wednesday 30 December 2026,True,18:45,19:30,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDeMAO
 wakefield,Thursday 31 December 2026,True,08:30,09:15,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDuMAO
-london-wandsworth,Thursday 24 December 2026,True,16:15,17:00,Miss Annie Cruse,001Pz00000xbkZlIAI,Female,a0O2000000AeJMYEA3,a0WTw000003iAa3MAE
 london-wandsworth,Thursday 24 December 2026,True,17:00,17:45,Miss Annie Cruse,001Pz00000xbkZlIAI,Female,a0O2000000AeJMYEA3,a0WTw000003iAa3MAE
-london-wandsworth,Thursday 31 December 2026,True,11:30,12:15,Miss Annie Cruse,001Pz00000xbkZlIAI,Female,a0O2000000AeJMYEA3,a0WTw000003iAZyMAM
 london-wandsworth,Thursday 31 December 2026,True,13:00,13:45,Miss Annie Cruse,001Pz00000xbkZlIAI,Female,a0O2000000AeJMYEA3,a0WTw000003iAZyMAM
 london-wandsworth,Thursday 31 December 2026,True,13:45,14:30,Miss Annie Cruse,001Pz00000xbkZlIAI,Female,a0O2000000AeJMYEA3,a0WTw000003iAZyMAM
 london-wandsworth,Thursday 31 December 2026,True,15:30,16:15,Miss Annie Cruse,001Pz00000xbkZlIAI,Female,a0O2000000AeJMYEA3,a0WTw000003iAa4MAE
