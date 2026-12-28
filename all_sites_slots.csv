@@ -5,7 +5,6 @@ aberdeen,Thursday 7 January 2027,True,12:15,13:00,Mrs Jennifer Dunbar,001w000001
 aberdeen,Thursday 7 January 2027,True,13:00,13:45,Mrs Jennifer Dunbar,001w000001L7d6sAAB,Female,a0O2000000AeJ9zEAF,a0WTw000004MW0aMAG
 aberdeen,Thursday 7 January 2027,True,13:45,14:30,Mrs Jennifer Dunbar,001w000001L7d6sAAB,Female,a0O2000000AeJ9zEAF,a0WTw000004MW0aMAG
 aberdeen,Thursday 7 January 2027,True,18:15,19:00,Mrs Jennifer Dunbar,001w000001L7d6sAAB,Female,a0O2000000AeJ9zEAF,a0WTw000004MW0cMAG
-aylesbury,Wednesday 30 December 2026,True,14:30,15:15,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003qvoeMAA
 aylesbury,Monday 4 January 2027,True,09:00,09:45,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003yiFRMAY
 aylesbury,Monday 4 January 2027,True,09:45,10:30,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003yiFRMAY
 aylesbury,Monday 4 January 2027,True,11:30,12:15,Mrs Laura Edmonds,001w000001MYDvOAAX,Female,a0Ow000000GSYnfEAH,a0WTw000003yiFRMAY
@@ -61,8 +60,6 @@ brighton,Wednesday 6 January 2027,True,13:00,13:45,Mrs Nadia Tabak,0014J00000yyl
 bristol-clifton,Thursday 31 December 2026,True,17:00,17:45,Miss Fiona Everton,00120000010rxT0AAI,Female,a0O2000000AeJBqEAN,a0WTw000003iBRCMA2
 bristol-clifton,Thursday 7 January 2027,True,17:15,18:00,Miss Fiona Everton,00120000010rxT0AAI,Female,a0O2000000AeJBqEAN,a0WTw000003iBRDMA2
 bristol-clifton,Friday 8 January 2027,True,11:30,12:15,Mr Will Astill,001Pz00000yLC6xIAG,Male,a0O2000000AeJBqEAN,a0WTw0000043gn1MAA
-bristol-north,Thursday 7 January 2027,True,14:15,15:00,Mr Aaron Armoogum (ADULTS ONLY),001Pz00000E9tdFIAR,Male,a0Ow000000KKrHiEAL,a0WTw0000040DXlMAM
-cardiff-bay,Thursday 31 December 2026,True,15:00,15:45,Ms Keshika Tharimena,001Pz00000OO3rnIAD,Female,a0O2000000AeJMKEA3,a0WPz00000XFgekMAD
 cardiff-bay,Thursday 7 January 2027,True,09:30,10:15,Ms Keshika Tharimena,001Pz00000OO3rnIAD,Female,a0O2000000AeJMKEA3,a0WTw000004D3BKMA0
 cardiff-bay,Friday 8 January 2027,True,08:00,08:45,Ms Keshika Tharimena,001Pz00000OO3rnIAD,Female,a0O2000000AeJMKEA3,a0WTw000004D3BkMAK
 cardiff-bay,Friday 8 January 2027,True,14:00,14:45,Ms Keshika Tharimena,001Pz00000OO3rnIAD,Female,a0O2000000AeJMKEA3,a0WTw000004D3BxMAK
@@ -70,12 +67,13 @@ cardiff-bay,Friday 8 January 2027,True,16:00,16:45,Ms Keshika Tharimena,001Pz000
 chelmsford,Wednesday 6 January 2027,True,12:30,13:15,Ms Ropafadzo Gunduza,0014J00000qUVeIQAW,Female,a0O2000000AeJCLEA3,a0WPz00000W2EBIMA3
 chelmsford,Wednesday 6 January 2027,True,13:15,14:00,Ms Ropafadzo Gunduza,0014J00000qUVeIQAW,Female,a0O2000000AeJCLEA3,a0WPz00000W2EBIMA3
 chelmsford,Friday 8 January 2027,True,14:00,14:45,Ms Ropafadzo Gunduza,0014J00000qUVeIQAW,Female,a0O2000000AeJCLEA3,a0WTw000004CWN5MAO
-cheltenham,Tuesday 29 December 2026,True,17:00,17:45,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WPz00000WPJNLMA5
 cheltenham,Tuesday 29 December 2026,True,17:45,18:30,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WPz00000WPJNLMA5
 cheltenham,Wednesday 30 December 2026,True,08:00,08:45,Mr Huw Dimond,0014J00000Fz9YpQAJ,Male,a0O2000000AeJHTEA3,a0WTw000003qVDAMA2
 cheltenham,Wednesday 30 December 2026,True,11:30,12:15,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WTw000004Q8IzMAK
 cheltenham,Wednesday 30 December 2026,True,13:00,13:45,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WTw000004Q8PRMA0
 cheltenham,Monday 4 January 2027,True,13:45,14:30,Mr Daniel Blijweert,001Pz00000orL6OIAU,Male,a0O2000000AeJHTEA3,a0WTw0000048euFMAQ
+cheltenham,Tuesday 5 January 2027,True,14:30,15:15,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WTw0000048T69MAE
+cheltenham,Tuesday 5 January 2027,True,15:15,16:00,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WTw0000048T69MAE
 cheltenham,Thursday 7 January 2027,True,11:00,11:45,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WTw0000048T5xMAE
 cheltenham,Thursday 7 January 2027,True,10:45,11:30,Mrs Jodie Breach,00120000010rxfJAAQ,Female,a0O2000000AeJHTEA3,a0WTw0000044zKOMAY
 cheltenham,Thursday 7 January 2027,True,14:30,15:15,Miss Sarah Shephard,0014J00000Gt5LjQAJ,Female,a0O2000000AeJHTEA3,a0WTw0000048T6MMAU
@@ -87,14 +85,13 @@ cottingley,Wednesday 6 January 2027,True,09:15,10:00,Mr Sam Butterfield,0014J000
 cottingley,Wednesday 6 January 2027,True,12:30,13:15,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjmMAC
 cottingley,Wednesday 6 January 2027,True,15:00,15:45,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjyMAC
 cottingley,Wednesday 6 January 2027,True,17:00,17:45,Mr Sam Butterfield,0014J00000bfq4GQAQ,Male,a0O2000000AeJH7EAN,a0WTw000004GcjyMAC
-covent-garden,Tuesday 29 December 2026,True,11:45,12:30,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004AgjtMAC
-covent-garden,Tuesday 29 December 2026,True,14:45,15:30,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004Agk8MAC
 covent-garden,Tuesday 29 December 2026,True,15:30,16:15,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004Agk8MAC
 covent-garden,Thursday 31 December 2026,True,09:45,10:30,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004AgkNMAS
 covent-garden,Thursday 31 December 2026,True,11:30,12:15,Miss Gillian Du Toit,0012000000z9qraAAA,Female,a0O2000000AeJChEAN,a0WTw000004AgkNMAS
 covent-garden,Monday 4 January 2027,True,13:30,14:15,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000Vdrh6MAB
 covent-garden,Monday 4 January 2027,True,14:15,15:00,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000Vdrh6MAB
 covent-garden,Monday 4 January 2027,True,16:00,16:45,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdrhMMAR
+covent-garden,Monday 4 January 2027,True,16:45,17:30,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdrhMMAR
 covent-garden,Tuesday 5 January 2027,True,09:00,09:45,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdKs8MAF
 covent-garden,Tuesday 5 January 2027,True,09:45,10:30,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdKs8MAF
 covent-garden,Tuesday 5 January 2027,True,10:30,11:15,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdKs8MAF
@@ -118,10 +115,6 @@ covent-garden,Thursday 7 January 2027,True,15:45,16:30,Mr Chris Williams,0012X00
 covent-garden,Friday 8 January 2027,True,09:00,09:45,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdKsAMAV
 covent-garden,Friday 8 January 2027,True,09:45,10:30,Mr Chris Williams,0012X00001qXVOWQA4,Male,a0O2000000AeJChEAN,a0WPz00000VdKsAMAV
 covent-garden,Friday 8 January 2027,True,14:30,15:15,Mr Lewis Johnson,001w000001cdPl9AAE,Male,a0O2000000AeJChEAN,a0WTw0000042rsPMAQ
-crawley,Monday 28 December 2026,True,08:00,08:45,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9JHMAY
-crawley,Monday 28 December 2026,True,08:45,09:30,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9JHMAY
-crawley,Monday 28 December 2026,True,09:30,10:15,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9JHMAY
-crawley,Monday 28 December 2026,True,10:15,11:00,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9JHMAY
 crawley,Sunday 3 January 2027,True,08:00,08:45,Mrs Karina Hall,0014J00000j3usGQAQ,Female,a0O2000000AeJCnEAN,a0WTw000003igTFMAY
 crawley,Sunday 3 January 2027,True,09:15,10:00,Mrs Karina Hall,0014J00000j3usGQAQ,Female,a0O2000000AeJCnEAN,a0WTw000003igTFMAY
 crawley,Sunday 3 January 2027,True,10:00,10:45,Mrs Karina Hall,0014J00000j3usGQAQ,Female,a0O2000000AeJCnEAN,a0WTw000003igTFMAY
@@ -142,10 +135,12 @@ crawley,Friday 8 January 2027,True,11:30,12:15,Mrs Karina Hall,0014J00000j3usGQA
 crawley,Friday 8 January 2027,True,11:30,12:15,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9W6MAI
 crawley,Friday 8 January 2027,True,12:15,13:00,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9W6MAI
 crawley,Friday 8 January 2027,True,13:00,13:45,Mrs Rasheela Fareed,001Pz000007MY77IAG,Female,a0O2000000AeJCnEAN,a0WTw000003z9W6MAI
+crawley,Sunday 10 January 2027,True,08:00,08:45,Mrs Karina Hall,0014J00000j3usGQAQ,Female,a0O2000000AeJCnEAN,a0WTw000003igTGMAY
+crawley,Sunday 10 January 2027,True,08:45,09:30,Mrs Karina Hall,0014J00000j3usGQAQ,Female,a0O2000000AeJCnEAN,a0WTw000003igTGMAY
+crawley,Sunday 10 January 2027,True,09:30,10:15,Mrs Karina Hall,0014J00000j3usGQAQ,Female,a0O2000000AeJCnEAN,a0WTw000003igTGMAY
 croydon-central,Thursday 7 January 2027,True,13:45,14:30,Ms Lucy Redmond,0012X00001ordv2QAA,Female,a0Ow000000KKrHlEAL,a0WTw000003gE3cMAE
 croydon-central,Thursday 7 January 2027,True,14:30,15:15,Ms Lucy Redmond,0012X00001ordv2QAA,Female,a0Ow000000KKrHlEAL,a0WTw000003gE3cMAE
 derby-gym,Thursday 31 December 2026,True,08:00,08:45,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WPz00000JnKjBMAV
-derby-gym,Thursday 31 December 2026,True,08:45,09:30,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WPz00000JnKjBMAV
 derby-gym,Tuesday 5 January 2027,True,08:00,08:45,Mr Steven Tjon Soei Len,00120000010rxMHAAY,Male,a0Ow000000KKrHZEA1,a0WTw000004Q03lMAC
 derby-gym,Tuesday 5 January 2027,True,14:00,14:45,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WTw000004DYVZMA4
 derby-gym,Tuesday 5 January 2027,True,14:45,15:30,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WTw000004DYVZMA4
@@ -159,7 +154,6 @@ derby-gym,Thursday 7 January 2027,True,14:45,15:30,Mr Richard Baines,00120000010
 derby-gym,Friday 8 January 2027,True,13:00,13:45,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WTw000004DYjwMAG
 derby-gym,Friday 8 January 2027,True,13:45,14:30,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WTw000004DYjwMAG
 derby-gym,Friday 8 January 2027,True,14:30,15:15,Mr Richard Baines,00120000010rxT9AAI,Male,a0Ow000000KKrHZEA1,a0WTw000004DYjwMAG
-derby,Thursday 7 January 2027,True,13:00,13:45,Mrs Rebecca Walker,00120000010rxUOAAY,Female,a0O2000000AeJHVEA3,a0WTw000004DxsnMAC
 derby,Thursday 7 January 2027,True,14:45,15:30,Mrs Rebecca Walker,00120000010rxUOAAY,Female,a0O2000000AeJHVEA3,a0WTw000004DxsnMAC
 devonshire,Tuesday 5 January 2027,True,15:15,16:00,Mr Adam Yates,0014J00000lAmruQAC,Male,a0Ow000000KKrHnEAL,a0WPz00000S11HJMAZ
 devonshire,Friday 8 January 2027,True,08:00,08:45,Sam Craig,001Pz00000zaKOYIA2,Male,a0Ow000000KKrHnEAL,a0WPz00000S0lctMAB
@@ -207,12 +201,9 @@ edinburgh,Friday 8 January 2027,True,16:00,16:45,Mr Kern Tynan,001Tw00000wBdkdIA
 enfield,Wednesday 6 January 2027,True,10:30,11:15,Mrs Seral Ramadan,0014J00000lAsEyQAK,Female,a0Ow000000KKrHaEAL,a0WTw0000040FMYMA2
 enfield,Wednesday 6 January 2027,True,13:30,14:15,Mrs Seral Ramadan,0014J00000lAsEyQAK,Female,a0Ow000000KKrHaEAL,a0WTw0000040FMqMAM
 farnham,Tuesday 5 January 2027,True,08:00,08:45,Mrs Helen Jermy,001Pz00000IkFTBIA3,Female,a0O2000000AeJDXEA3,a0WTw000003zFN1MAM
-farnham,Tuesday 5 January 2027,True,08:45,09:30,Mrs Helen Jermy,001Pz00000IkFTBIA3,Female,a0O2000000AeJDXEA3,a0WTw000003zFN1MAM
-farnham,Tuesday 5 January 2027,True,13:30,14:15,Mrs Helen Jermy,001Pz00000IkFTBIA3,Female,a0O2000000AeJDXEA3,a0WTw000003zFN7MAM
 farnham,Thursday 7 January 2027,True,13:00,13:45,Mrs Helen Jermy,001Pz00000IkFTBIA3,Female,a0O2000000AeJDXEA3,a0WTw000003zFNKMA2
 farnham,Thursday 7 January 2027,True,13:45,14:30,Mrs Helen Jermy,001Pz00000IkFTBIA3,Female,a0O2000000AeJDXEA3,a0WTw000003zFNKMA2
 glasgow-giffnock,Tuesday 5 January 2027,True,08:00,08:45,Mr Daniel Tiboldi,001Tw00000zycSIIAY,Male,a0Ow000000CH7gtEAD,a0WTw000004HgeUMAS
-glasgow-giffnock,Tuesday 5 January 2027,True,08:45,09:30,Mr Daniel Tiboldi,001Tw00000zycSIIAY,Male,a0Ow000000CH7gtEAD,a0WTw000004HgeUMAS
 glasgow-giffnock,Tuesday 5 January 2027,True,10:30,11:15,Mr Daniel Tiboldi,001Tw00000zycSIIAY,Male,a0Ow000000CH7gtEAD,a0WTw000004HgeUMAS
 glasgow-giffnock,Thursday 7 January 2027,True,12:00,12:45,Mr Daniel Tiboldi,001Tw00000zycSIIAY,Male,a0Ow000000CH7gtEAD,a0WTw000004HgesMAC
 glasgow-giffnock,Thursday 7 January 2027,True,13:45,14:30,Mr Daniel Tiboldi,001Tw00000zycSIIAY,Male,a0Ow000000CH7gtEAD,a0WTw000004HgesMAC
@@ -222,9 +213,7 @@ glasgow-giffnock,Thursday 7 January 2027,True,17:00,17:45,Mr Daniel Tiboldi,001T
 glasgow-giffnock,Thursday 7 January 2027,True,17:45,18:30,Mr Daniel Tiboldi,001Tw00000zycSIIAY,Male,a0Ow000000CH7gtEAD,a0WTw000004Hgf4MAC
 glasgow,Tuesday 5 January 2027,True,10:30,11:15,Miss Hannah Polden,001Tw00000wAYvEIAW,Female,a0O2000000AeJDpEAN,a0WTw000004Niu6MAC
 glasgow,Thursday 7 January 2027,True,15:30,16:15,Miss Hannah Polden,001Tw00000wAYvEIAW,Female,a0O2000000AeJDpEAN,a0WTw000004NjTaMAK
-glasgow-hospital,Tuesday 29 December 2026,True,08:30,09:15,Mrs Claire Beckett,00120000012fi2jAAA,Female,a0O2000000AeJHXEA3,a0WTw000004NYbNMAW
 glasgow-hospital,Tuesday 29 December 2026,True,09:15,10:00,Mrs Claire Beckett,00120000012fi2jAAA,Female,a0O2000000AeJHXEA3,a0WTw000004NYbNMAW
-glasgow-hospital,Tuesday 29 December 2026,True,10:00,10:45,Mrs Claire Beckett,00120000012fi2jAAA,Female,a0O2000000AeJHXEA3,a0WTw000004NYbNMAW
 glasgow-hospital,Tuesday 5 January 2027,True,08:30,09:15,Mrs Claire Beckett,00120000012fi2jAAA,Female,a0O2000000AeJHXEA3,a0WTw000004NYbOMAW
 glasgow-hospital,Wednesday 6 January 2027,True,08:00,08:45,Mr Andrew Walker,00120000010rxLTAAY,Male,a0O2000000AeJHXEA3,a0WTw000004OPRCMA4
 glasgow-hospital,Wednesday 6 January 2027,True,08:45,09:30,Mr Andrew Walker,00120000010rxLTAAY,Male,a0O2000000AeJHXEA3,a0WTw000004OPRCMA4
@@ -267,6 +256,11 @@ haywards-heath,Wednesday 30 December 2026,True,08:00,08:45,Miss Georgina Little 
 haywards-heath,Wednesday 30 December 2026,True,08:45,09:30,Miss Georgina Little (18yrs+),001Pz00000uhECMIA2,Female,a0O2000000AeJHZEA3,a0WPz00000VVnE1MAL
 haywards-heath,Wednesday 30 December 2026,True,15:00,15:45,Mr Steven Bannister (16yrs+),00120000010MTr6AAG,Male,a0O2000000AeJHZEA3,a0WPz00000VVNFJMA5
 haywards-heath,Wednesday 30 December 2026,True,15:45,16:30,Mr Steven Bannister (16yrs+),00120000010MTr6AAG,Male,a0O2000000AeJHZEA3,a0WPz00000VVNFJMA5
+haywards-heath,Thursday 31 December 2026,True,08:00,08:45,Mr Mahli Macwana (18+ only),001Tw00000xZTupIAG,Male,a0O2000000AeJHZEA3,a0WTw0000045ufKMAQ
+haywards-heath,Thursday 31 December 2026,True,08:45,09:30,Mr Mahli Macwana (18+ only),001Tw00000xZTupIAG,Male,a0O2000000AeJHZEA3,a0WTw0000045ufKMAQ
+haywards-heath,Thursday 31 December 2026,True,14:00,14:45,Mr Steven Bannister (16yrs+),00120000010MTr6AAG,Male,a0O2000000AeJHZEA3,a0WPz00000VViLLMA1
+haywards-heath,Thursday 31 December 2026,True,14:45,15:30,Mr Steven Bannister (16yrs+),00120000010MTr6AAG,Male,a0O2000000AeJHZEA3,a0WPz00000VViLLMA1
+haywards-heath,Thursday 31 December 2026,True,14:30,15:15,Mr Mahli Macwana (18+ only),001Tw00000xZTupIAG,Male,a0O2000000AeJHZEA3,a0WTw0000045ufLMAQ
 haywards-heath,Wednesday 6 January 2027,True,14:30,15:15,Mr Steven Bannister (16yrs+),00120000010MTr6AAG,Male,a0O2000000AeJHZEA3,a0WTw000004Sw1yMAC
 haywards-heath,Wednesday 6 January 2027,True,16:00,16:45,Mr Steven Bannister (16yrs+),00120000010MTr6AAG,Male,a0O2000000AeJHZEA3,a0WTw000004Sw1yMAC
 haywards-heath,Wednesday 6 January 2027,True,16:45,17:30,Mr Steven Bannister (16yrs+),00120000010MTr6AAG,Male,a0O2000000AeJHZEA3,a0WTw000004Sw1yMAC
@@ -280,7 +274,6 @@ haywards-heath,Friday 8 January 2027,True,11:30,12:15,Miss Georgina Little (18yr
 hemel-hempstead,Monday 4 January 2027,True,10:30,11:15,Mr Luigi Bartoli,001Pz00000PN6CvIAL,Male,a0Ow000000KKrHpEAL,a0WTw000004E8UsMAK
 hemel-hempstead,Friday 8 January 2027,True,10:00,10:45,Mr Luigi Bartoli,001Pz00000PN6CvIAL,Male,a0Ow000000KKrHpEAL,a0WTw000004E8UtMAK
 hemel-hempstead,Friday 8 January 2027,True,14:30,15:15,Mr Luigi Bartoli,001Pz00000PN6CvIAL,Male,a0Ow000000KKrHpEAL,a0WTw000004E8VGMA0
-hereford,Monday 4 January 2027,True,08:30,09:15,Mrs Fiona Milne,001w000001FIhRDAA1,Female,a0O2000000AeJHaEAN,a0WTw0000044nzJMAQ
 hereford,Tuesday 5 January 2027,True,09:15,10:00,Mrs Swarada Kulkarni,001Pz00000hCCfsIAG,Female,a0O2000000AeJHaEAN,a0WTw000004AmHNMA0
 hereford,Tuesday 5 January 2027,True,08:30,09:15,Mrs Fiona Milne,001w000001FIhRDAA1,Female,a0O2000000AeJHaEAN,a0WTw0000044nzKMAQ
 hereford,Tuesday 5 January 2027,True,15:30,16:15,Mrs Fiona Milne,001w000001FIhRDAA1,Female,a0O2000000AeJHaEAN,a0WTw0000048R97MAE
@@ -420,6 +413,7 @@ nottingham,Tuesday 5 January 2027,True,10:30,11:15,Mrs Carly Glazebrook,001w0000
 nottingham,Wednesday 6 January 2027,True,08:00,08:45,Mrs Carly Glazebrook,001w000001NjDG6AAN,Female,a0O2000000AeJHLEA3,a0WTw000003n8bAMAQ
 nottingham,Wednesday 6 January 2027,True,13:30,14:15,Mrs Carly Glazebrook,001w000001NjDG6AAN,Female,a0O2000000AeJHLEA3,a0WTw000003n8bIMAQ
 nottingham,Thursday 7 January 2027,True,10:00,10:45,Mrs Natasha Alshishani,0014J00000qSen5QAC,Female,a0O2000000AeJHLEA3,a0WTw000003n9q3MAA
+london-paddington,Tuesday 5 January 2027,True,12:00,12:45,Mr Tom Codrington,00120000010rxPXAAY,Male,a0O2000000AeJIPEA3,a0WPz00000W2EBsMAN
 london-paddington,Thursday 7 January 2027,True,08:30,09:15,Mr Tom Codrington,00120000010rxPXAAY,Male,a0O2000000AeJIPEA3,a0WPz00000W2EBSMA3
 london-paddington,Thursday 7 January 2027,True,09:00,09:45,Mr Mirco Paldo,0014J00000qVtKkQAK,Male,a0O2000000AeJIPEA3,a0WTw000004GiZSMA0
 london-paddington,Thursday 7 January 2027,True,09:45,10:30,Mr Mirco Paldo,0014J00000qVtKkQAK,Male,a0O2000000AeJIPEA3,a0WTw000004GiZSMA0
@@ -452,8 +446,6 @@ romford,Thursday 7 January 2027,True,11:45,12:30,Mr Terry McRae,0014J00000supEDQ
 romford,Thursday 7 January 2027,True,14:00,14:45,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000TFrkSMAT
 romford,Thursday 7 January 2027,True,15:30,16:15,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000TFrkSMAT
 romford,Thursday 7 January 2027,True,16:15,17:00,Mr Terry McRae,0014J00000supEDQAY,Male,a0Ow000000KKqUwEAL,a0WPz00000TFrkSMAT
-rugby,Wednesday 30 December 2026,True,09:30,10:15,Mr Devesh Chohan,0012X00001sDklvQAC,Male,a0Ow000000KKrHXEA1,a0WTw000003n8E9MAI
-rugby,Wednesday 30 December 2026,True,10:15,11:00,Mr Devesh Chohan,0012X00001sDklvQAC,Male,a0Ow000000KKrHXEA1,a0WTw000003n8E9MAI
 rugby,Thursday 7 January 2027,True,16:45,17:30,Mr Devesh Chohan,0012X00001sDklvQAC,Male,a0Ow000000KKrHXEA1,a0WTw000003n8EUMAY
 rugby,Friday 8 January 2027,True,08:30,09:15,Mr Devesh Chohan,0012X00001sDklvQAC,Male,a0Ow000000KKrHXEA1,a0WTw000003n8EDMAY
 rugby,Friday 8 January 2027,True,09:45,10:30,Mr Devesh Chohan,0012X00001sDklvQAC,Male,a0Ow000000KKrHXEA1,a0WTw000003n8EDMAY
@@ -476,11 +468,9 @@ shipley,Thursday 7 January 2027,True,10:15,11:00,Mr Sam Butterfield,0014J00000bf
 shipley,Friday 8 January 2027,True,08:00,08:45,Miss Jen Willingham,00120000010rxPVAAY,Female,a0Ow000000EqYW5EAN,a0WTw000004GeybMAC
 st-albans,Monday 4 January 2027,True,15:00,15:45,Mr Miles Hammed-Brazel,0014J00000j1bIdQAI,Male,a0O2000000AeJL1EAN,a0WTw000004EQzqMAG
 st-albans,Tuesday 5 January 2027,True,11:00,11:45,Mr Miles Hammed-Brazel,0014J00000j1bIdQAI,Male,a0O2000000AeJL1EAN,a0WTw000004ER03MAG
-st-albans,Thursday 7 January 2027,True,08:00,08:45,Mr Miles Hammed-Brazel,0014J00000j1bIdQAI,Male,a0O2000000AeJL1EAN,a0WTw000004ER4rMAG
 st-albans,Thursday 7 January 2027,True,15:15,16:00,Mr Miles Hammed-Brazel,0014J00000j1bIdQAI,Male,a0O2000000AeJL1EAN,a0WTw000004ER53MAG
 stoke-poges,Thursday 7 January 2027,True,09:45,10:30,Mrs Michelle Hopkins,001w00000162XnUAAU,Female,a0O2000000AeJLAEA3,a0WTw0000044ssTMAQ
 stoke-poges,Thursday 7 January 2027,True,11:30,12:15,Mrs Michelle Hopkins,001w00000162XnUAAU,Female,a0O2000000AeJLAEA3,a0WTw0000044ssTMAQ
-surbiton,Tuesday 5 January 2027,True,13:30,14:15,Ms Dominika Kwasniewska (16+ only),001Pz0000149GqnIAE,Female,a0O2000000AeJLHEA3,a0WTw0000040EKBMA2
 surbiton,Wednesday 6 January 2027,True,11:45,12:30,Ms Dominika Kwasniewska (16+ only),001Pz0000149GqnIAE,Female,a0O2000000AeJLHEA3,a0WTw0000040EKJMA2
 surbiton,Thursday 7 January 2027,True,14:45,15:30,Ms Dominika Kwasniewska (16+ only),001Pz0000149GqnIAE,Female,a0O2000000AeJLHEA3,a0WTw0000040EKRMA2
 surbiton,Thursday 7 January 2027,True,16:30,17:15,Ms Dominika Kwasniewska (16+ only),001Pz0000149GqnIAE,Female,a0O2000000AeJLHEA3,a0WTw0000040EKVMA2
@@ -488,15 +478,13 @@ surbiton,Thursday 7 January 2027,True,18:00,18:45,Ms Dominika Kwasniewska (16+ o
 surbiton,Friday 8 January 2027,True,08:30,09:15,Ms Dominika Kwasniewska (16+ only),001Pz0000149GqnIAE,Female,a0O2000000AeJLHEA3,a0WTw0000040EK4MAM
 surbiton,Friday 8 January 2027,True,11:15,12:00,Ms Dominika Kwasniewska (16+ only),001Pz0000149GqnIAE,Female,a0O2000000AeJLHEA3,a0WTw0000040EK4MAM
 surbiton,Friday 8 January 2027,True,14:00,14:45,Ms Dominika Kwasniewska (16+ only),001Pz0000149GqnIAE,Female,a0O2000000AeJLHEA3,a0WTw0000040EKCMA2
-telford,Monday 4 January 2027,True,10:15,11:00,Mrs Jasmine Oakley,0012X00001os1lcQAA,Female,a0O2000000AeJLQEA3,a0WTw000004CtcjMAC
 tunbridge-wells,Monday 4 January 2027,True,09:30,10:15,Miss Alexandra White 15yrs +,001Pz00000NGwscIAD,Female,a0O2000000AeJHnEAN,a0WTw0000048AHeMAM
-tunbridge-wells,Monday 4 January 2027,True,11:30,12:15,Miss Alexandra White 15yrs +,001Pz00000NGwscIAD,Female,a0O2000000AeJHnEAN,a0WTw0000048AHeMAM
 tunbridge-wells,Monday 4 January 2027,True,16:00,16:45,Miss Alexandra White 15yrs +,001Pz00000NGwscIAD,Female,a0O2000000AeJHnEAN,a0WTw0000048AI6MAM
 tunbridge-wells,Tuesday 5 January 2027,True,13:30,14:15,Miss Alexandra White 15yrs +,001Pz00000NGwscIAD,Female,a0O2000000AeJHnEAN,a0WTw0000048ALXMA2
+wakefield,Wednesday 30 December 2026,True,13:00,13:45,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDWMA4
 wakefield,Wednesday 30 December 2026,True,18:30,19:15,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDeMAO
 wakefield,Thursday 31 December 2026,True,08:30,09:15,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDuMAO
 wakefield,Monday 4 January 2027,True,14:00,14:45,Mr Richard Walker,001Tw00000w6pxjIAA,Male,a0Ow000000CI9UKEA1,a0WTw000004GaGaMAK
-wakefield,Wednesday 6 January 2027,True,17:00,17:45,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDfMAO
 wakefield,Wednesday 6 January 2027,True,17:45,18:30,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDfMAO
 wakefield,Wednesday 6 January 2027,True,18:30,19:15,Mr Ashley Delaney,001Tw00000vHBuIIAW,Male,a0Ow000000CI9UKEA1,a0WTw000004ECDfMAO
 london-wandsworth,Tuesday 5 January 2027,True,09:00,09:45,Miss Annie Cruse,001Pz00000xbkZlIAI,Female,a0O2000000AeJMYEA3,a0WTw000003iATRMA2
@@ -519,7 +507,6 @@ york,Thursday 7 January 2027,True,08:45,09:30,Mr Jason Rohun,0014J00000qWSgZQAW,
 york,Friday 8 January 2027,True,08:00,08:45,Mr Jason Rohun,0014J00000qWSgZQAW,Male,a0O2000000AeJHqEAN,a0WTw0000041jCNMAY
 york,Friday 8 January 2027,True,14:30,15:15,Mr Jason Rohun,0014J00000qWSgZQAW,Male,a0O2000000AeJHqEAN,a0WTw000004IkYLMA0
 barbican-medical-centre,Tuesday 29 December 2026,True,08:30,09:15,Mr Vladislav Bubnov,001w0000018E8MqAAK,Male,a0O4J00000AMxsCUAT,a0WPz00000X15WPMAZ
-barbican-medical-centre,Tuesday 29 December 2026,True,09:15,10:00,Mr Vladislav Bubnov,001w0000018E8MqAAK,Male,a0O4J00000AMxsCUAT,a0WPz00000X15WPMAZ
 barbican-medical-centre,Thursday 31 December 2026,True,08:30,09:15,Mr Vladislav Bubnov,001w0000018E8MqAAK,Male,a0O4J00000AMxsCUAT,a0WPz00000X15WRMAZ
 barbican-medical-centre,Thursday 7 January 2027,True,09:15,10:00,Mr Vladislav Bubnov,001w0000018E8MqAAK,Male,a0O4J00000AMxsCUAT,a0WPz00000X15WWMAZ
 barbican-medical-centre,Thursday 7 January 2027,True,11:00,11:45,Ms Deborah Newton-Salam,00120000010rxVzAAI,Female,a0O4J00000AMxsCUAT,a0WTw000004HwNIMA0
